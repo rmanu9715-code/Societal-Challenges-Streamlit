@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+civicbridge.db
+.streamlit/secrets.toml
+.DS_Store
